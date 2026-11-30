@@ -33,7 +33,7 @@
       "name": "regime_2",
       "badge": "validated",
       "note": "Validated regime \u00b7 \u03c3=0.77% \u00b7 \u03bc=-0.010% per hour",
-      "count": 4170,
+      "count": 4171,
       "pct": 6.96,
       "mean_posterior": 0.9583,
       "mean_entropy": 0.0974,
@@ -108,8 +108,8 @@
       "mean_posterior": 0.977,
       "mean_entropy": 0.0556,
       "mean_next_bar_return_pct": -0.0029,
-      "std_next_bar_return_pct": 0.4112,
-      "annualized_sharpe": -0.65,
+      "std_next_bar_return_pct": 0.4113,
+      "annualized_sharpe": -0.66,
       "self_transition_prob": 0.403
     },
     {
