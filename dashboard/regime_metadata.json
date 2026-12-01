@@ -24,7 +24,7 @@
       "mean_posterior": 0.9577,
       "mean_entropy": 0.1006,
       "mean_next_bar_return_pct": 0.031,
-      "std_next_bar_return_pct": 0.7521,
+      "std_next_bar_return_pct": 0.752,
       "annualized_sharpe": 3.86,
       "self_transition_prob": 0.382
     },
@@ -89,7 +89,7 @@
       "name": "regime_6",
       "badge": "validated",
       "note": "Validated regime \u00b7 \u03c3=0.65% \u00b7 \u03bc=+0.025% per hour",
-      "count": 8533,
+      "count": 8534,
       "pct": 14.24,
       "mean_posterior": 0.9595,
       "mean_entropy": 0.0995,
