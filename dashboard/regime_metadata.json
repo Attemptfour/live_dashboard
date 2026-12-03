@@ -117,13 +117,13 @@
       "name": "regime_8",
       "badge": "validated",
       "note": "Validated regime \u00b7 \u03c3=1.31% \u00b7 \u03bc=+0.010% per hour",
-      "count": 2550,
+      "count": 2551,
       "pct": 4.25,
       "mean_posterior": 0.9538,
       "mean_entropy": 0.1122,
-      "mean_next_bar_return_pct": 0.0108,
-      "std_next_bar_return_pct": 1.3017,
-      "annualized_sharpe": 0.78,
+      "mean_next_bar_return_pct": 0.0103,
+      "std_next_bar_return_pct": 1.3018,
+      "annualized_sharpe": 0.74,
       "self_transition_prob": 0.67
     },
     {
