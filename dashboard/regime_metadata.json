@@ -5,14 +5,14 @@
       "name": "regime_0",
       "badge": "validated",
       "note": "Validated regime \u00b7 \u03c3=1.01% \u00b7 \u03bc=-0.026% per hour",
-      "count": 2409,
+      "count": 2410,
       "pct": 4.01,
       "mean_posterior": 0.958,
-      "mean_entropy": 0.1062,
-      "mean_next_bar_return_pct": -0.025,
-      "std_next_bar_return_pct": 1.0044,
-      "annualized_sharpe": -2.33,
-      "self_transition_prob": 0.801
+      "mean_entropy": 0.1061,
+      "mean_next_bar_return_pct": -0.0251,
+      "std_next_bar_return_pct": 1.0042,
+      "annualized_sharpe": -2.34,
+      "self_transition_prob": 0.802
     },
     {
       "regime": 1,
