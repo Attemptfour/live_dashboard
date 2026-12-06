@@ -5,8 +5,8 @@
       "name": "regime_0",
       "badge": "validated",
       "note": "Validated regime \u00b7 \u03c3=1.01% \u00b7 \u03bc=-0.026% per hour",
-      "count": 2423,
-      "pct": 4.03,
+      "count": 2424,
+      "pct": 4.04,
       "mean_posterior": 0.9581,
       "mean_entropy": 0.1061,
       "mean_next_bar_return_pct": -0.0223,
@@ -121,9 +121,9 @@
       "pct": 4.29,
       "mean_posterior": 0.9531,
       "mean_entropy": 0.1134,
-      "mean_next_bar_return_pct": 0.0022,
-      "std_next_bar_return_pct": 1.3079,
-      "annualized_sharpe": 0.16,
+      "mean_next_bar_return_pct": 0.0025,
+      "std_next_bar_return_pct": 1.3078,
+      "annualized_sharpe": 0.18,
       "self_transition_prob": 0.668
     },
     {
