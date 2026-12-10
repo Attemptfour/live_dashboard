@@ -75,7 +75,7 @@
       "name": "regime_5",
       "badge": "validated",
       "note": "Validated regime \u00b7 \u03c3=0.65% \u00b7 \u03bc=-0.009% per hour",
-      "count": 9294,
+      "count": 9295,
       "pct": 15.45,
       "mean_posterior": 0.9669,
       "mean_entropy": 0.0816,
@@ -94,7 +94,7 @@
       "mean_posterior": 0.9593,
       "mean_entropy": 0.0999,
       "mean_next_bar_return_pct": 0.0218,
-      "std_next_bar_return_pct": 0.651,
+      "std_next_bar_return_pct": 0.6509,
       "annualized_sharpe": 3.14,
       "self_transition_prob": 0.369
     },
