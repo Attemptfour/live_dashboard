@@ -47,7 +47,7 @@
       "name": "regime_3",
       "badge": "validated",
       "note": "Validated regime \u00b7 \u03c3=0.40% \u00b7 \u03bc=-0.003% per hour",
-      "count": 12968,
+      "count": 12969,
       "pct": 21.53,
       "mean_posterior": 0.9755,
       "mean_entropy": 0.0583,
@@ -107,9 +107,9 @@
       "pct": 20.57,
       "mean_posterior": 0.9769,
       "mean_entropy": 0.0557,
-      "mean_next_bar_return_pct": -0.003,
+      "mean_next_bar_return_pct": -0.0029,
       "std_next_bar_return_pct": 0.4114,
-      "annualized_sharpe": -0.68,
+      "annualized_sharpe": -0.67,
       "self_transition_prob": 0.403
     },
     {
