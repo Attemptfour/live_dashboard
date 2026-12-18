@@ -89,13 +89,13 @@
       "name": "regime_6",
       "badge": "validated",
       "note": "Validated regime \u00b7 \u03c3=0.65% \u00b7 \u03bc=+0.025% per hour",
-      "count": 8615,
+      "count": 8616,
       "pct": 14.28,
       "mean_posterior": 0.9593,
       "mean_entropy": 0.1,
-      "mean_next_bar_return_pct": 0.0207,
+      "mean_next_bar_return_pct": 0.0206,
       "std_next_bar_return_pct": 0.6517,
-      "annualized_sharpe": 2.98,
+      "annualized_sharpe": 2.97,
       "self_transition_prob": 0.369
     },
     {
